@@ -1,0 +1,96 @@
+html, body, #app {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+}
+
+#app {
+    background-color: #f7f7f7;
+}
+
+.apply-site-container {
+    min-height: 800px;
+    display: none;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 20px 0 38px;
+}
+
+.flex {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.apply-site-container * {
+   /* box-sizing: border-box;*/
+}
+
+.apply-site-menu {
+    padding-top: 20px;
+    border: none;
+    margin-right: 10px;
+    width: 200px;
+    background-color: #fff;
+}
+
+.el-menu-item {
+    color: #000;
+}
+
+.apply-site-main {
+    padding: 48px 56px 48px 40px;
+    width: 900px;
+    background-color: #fff;
+}
+
+.apply-site-title {
+    font-size: 20px;
+    color: #333;
+    margin: 0 0 30px;
+    font-weight: 400;
+}
+
+.apply-site-footer {
+    float: right;
+    margin-top: 70px;
+    margin-right: 328px;
+}
+
+.apply-site-footer > button {
+    margin-left: 14px;
+}
+
+.apply-site-section + .apply-site-section {
+    padding-top: 32px;
+}
+
+.apply-site-feedback {
+    color: #666;
+    font-size: 14px;
+    padding-left: 16px;
+}
+
+.apply-site-feedback > p {
+    margin-bottom: 24px;
+}
+
+/* 申请历史相关样式 */
+.apply-history-content {
+    padding-bottom: 24px;
+}
+
+.approval-result-return {
+    color: #EB544D;
+}
+
+.approval-result-pass {
+    color: #5584FF;
+}

@@ -1,0 +1,357 @@
+﻿@charset "UTF-8";
+html,
+body,
+div,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+input,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+textarea,
+article,
+aside,
+audio,
+canvas,
+figure,
+footer,
+header,
+mark,
+menu,
+nav,
+section,
+time,
+video {
+  margin: 0;
+  padding: 0;
+}
+h1,
+h2,
+h4,
+h5,
+h6 {
+  font-size: 100%;
+  font-weight: normal;
+}
+article,
+aside,
+dialog,
+figure,
+footer,
+header,
+hgroup,
+nav,
+section,
+blockquote {
+  display: block;
+}
+ul,
+ol {
+  list-style: none;
+}
+img {
+  border: 0 none;
+  vertical-align: top;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+strong,
+em,
+i {
+  font-style: normal;
+  font-weight: normal;
+}
+ins {
+  text-decoration: underline;
+}
+del {
+  text-decoration: line-through;
+}
+mark {
+  background: none;
+}
+input::-ms-clear {
+  display: none !important;
+}
+input {
+  outline: #293D4;
+}
+a:hover {
+  text-decoration: none;
+}
+.cl:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  height: 0;
+  content: '.';
+}
+.cl {
+  zoom: 1;
+}
+li,
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+a:visited {
+  outline: 0;
+}
+body,
+html {
+  height: 100%;
+}
+body {
+  font: 12px/150% "Microsoft Yahei", Arial, Verdana, "sans-serif";
+}
+.w1200 {
+  width: 1200px;
+  margin: 0 auto;
+}
+.header-wrap {
+  height: 90px;
+  background-color: #fff;
+}
+.header-wrap .w1200 {
+  position: relative;
+}
+.header-wrap .logo-img {
+  display: inline-block;
+  width: 219px;
+  height: 90px;
+  background: url("../images/logo@2x.png") no-repeat center;
+  background-size: 212px 36px;
+}
+.header-wrap .menu {
+  float: right;
+}
+.header-wrap li {
+  float: left;
+  padding: 0px 33px;
+  min-width: 80px;
+  text-align: center;
+  cursor: pointer;
+}
+.header-wrap li > a {
+  display: block;
+  height: 90px;
+  line-height: 90px;
+  font-size: 16px;
+  color: #333333;
+}
+.header-wrap li > a .el-icon-arrow-down {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  background: url(../images/down_icon.png) no-repeat center;
+}
+.header-wrap li .item-sub-container {
+  display: none;
+  text-align: right;
+  z-index: 1000;
+  width: 1200px;
+  height: 78px;
+  line-height: 78px;
+  position: absolute;
+  top: 90px;
+  left: 0;
+  overflow: hidden;
+  border-top: 2px solid #CDCDCD;
+  box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.2);
+  box-shadow: 0px 15px 10px -15px rgba(0, 0, 0, 0.1);
+}
+.header-wrap li .item-sub-container:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1200px;
+  height: 78px;
+  line-height: 78px;
+  background-color: #ffffff;
+}
+.header-wrap li .item-sub-container > div {
+  display: inline-block;
+  height: 78px;
+  line-height: 78px;
+}
+.header-wrap li .item-sub-container .li-content1 {
+  transform: translateX(-249px);
+}
+.header-wrap li .item-sub-container .li-content2 {
+  transform: translateX(-310px);
+}
+.header-wrap li .item-sub-container .li-content3 {
+  transform: translateX(-285px);
+}
+.header-wrap li .item-sub-container .li-content4 {
+  transform: translateX(-82px);
+}
+.header-wrap li .item-sub-container a {
+  font-size: 14px;
+  color: #333333;
+  margin-right: 50px;
+  display: inline-block;
+  padding: 0;
+}
+.header-wrap li .item-sub-container a:last-child {
+  margin-right: 0;
+}
+.header-wrap li .item-sub-container a:hover,
+.header-wrap li .item-sub-container .cur-a {
+  color: #D42A1F;
+}
+
+.header-wrap li .item-sub-container a.noHover {
+  cursor: default;
+}
+.header-wrap li .item-sub-container a.noHover:hover {
+   color: #333333
+ }
+.header-wrap li .item-sub-container a.noHover.active {
+   color: #333333
+ }
+.header-wrap li:hover {
+  background-color: #E2231A;
+}
+.header-wrap li:hover > a {
+  color: #fff;
+}
+.header-wrap li:hover > a .el-icon-arrow-down {
+  background: url(../images/up_icon_h.png) no-repeat center;
+}
+.header-wrap li:hover .item-sub-container {
+  display: block;
+}
+.header-wrap .cur-li:after {
+  content: "";
+  width: 100%;
+  margin: -4px 0 auto;
+  height: 4px;
+  background-color: #e2231a;
+  display: block;
+}
+.footer-wrap {
+  height: 150px;
+  background: #1E1D20;
+}
+.footer-wrap .left-logo {
+  float: left;
+  width: 188px;
+  height: 150px;
+  background: url(../images/footer-logo.png) no-repeat center 28px;
+  background-size: 188px 33px;
+}
+.footer-wrap .right-code {
+  float: right;
+}
+.footer-wrap .right-code div {
+  float: left;
+  margin-right: 16px;
+}
+.footer-wrap .right-code div p {
+  font-size: 12px;
+  color: #909494;
+  margin-top: -6px;
+}
+.footer-wrap .right-code > a {
+  display: inline-block;
+  float: left;
+  margin-right: 16px;
+}
+.footer-wrap .right-code div:last-child {
+  margin-right: 0;
+}
+.footer-wrap .num {
+  width: 153px;
+  height: 150px;
+  background: url(../images/phone.png) no-repeat center 28px;
+  background-size: 153px 94px;
+}
+.footer-wrap .code1,
+.footer-wrap .code2 {
+  display: inline-block;
+  width: 80px;
+  height: 109px;
+}
+.footer-wrap .code1 {
+  background: url(../images/code1.png) no-repeat center 28px;
+  background-size: 80px;
+}
+.footer-wrap .code2 {
+  background: url(../images/jdlcn-footer-jdexpress-code.jpg) no-repeat center 28px;
+  background-size: 80px;
+}
+.footer-wrap .center {
+  display: inline-block;
+  width: 55%;
+}
+.footer-wrap .center p {
+  font-size: 13px;
+  color: #909494;
+  width: 100%;
+  text-align: center;
+  line-height: 1.5em;
+}
+.footer-wrap .center p i {
+  display: inline-block;
+  width: 18px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 4px;
+  background: url(../images/badge.png) no-repeat center;
+  background-size: 18px 20px;
+}
+.footer-wrap .a-box {
+  text-align: center;
+  margin: 28px 0 12px 0;
+  padding-left: 30px;
+}
+.footer-wrap .a-box li {
+  float: left;
+  padding: 0 15px;
+  border-right: 1px solid #ffffff;
+}
+.footer-wrap .a-box a {
+  font-size: 14px;
+  color: #FFFFFF;
+}
+.footer-wrap .a-box li:last-child {
+  border-right: 0 none;
+  padding-right: 0;
+}

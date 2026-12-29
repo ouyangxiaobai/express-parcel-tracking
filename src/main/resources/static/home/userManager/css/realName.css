@@ -1,0 +1,571 @@
+@charset "utf-8";
+
+body {
+    background: #f0f4f5;
+}
+
+.clear {
+    clear: both;
+}
+
+.viewAddress {
+    width: 1000px;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 38px;
+    overflow: auto;
+}
+
+.viewAddress .left {
+    width: 240px;
+    background: #fff;
+    float: left;
+    margin-right: 10px;
+    padding-bottom: 466px;
+    border-radius: 6px;
+}
+
+.viewAddress .left .title {
+    height: 68px;
+    width: 100%;
+    line-height: 68px;
+    font-size: 18px;
+    color: #555;
+}
+
+.viewAddress .right.title {
+    height: 68px;
+    width: 100%;
+    line-height: 68px;
+    font-size: 18px;
+    color: #555;
+}
+
+.viewAddress .right .title label {
+    height: 28px;
+    width: 750px;
+    display: inline-block;
+    font-size: 16px;
+    background-color: #f0f4f5;
+    text-align: center;
+}
+
+.viewAddress .right .title span {
+    height: 48px;
+    width: 750px;
+    display: inline-block;
+    font-size: 18px;
+    text-align: center;
+    background: rgb(255, 228, 181);
+}
+
+.viewAddress .left .title span {
+    height: 68px;
+    display: inline-block;
+}
+
+.titleText {
+    margin-left: 10px;
+}
+
+.viewAddress .left .title img {
+    vertical-align: middle;
+    margin-left: 13px;
+}
+
+.viewAddress .left ul li {
+    line-height: 55px;
+}
+
+.viewAddress .left ul li a {
+    color: #555;
+    font-size: 14px;
+    margin-left: 54px;
+}
+
+.viewAddress .left ul li .on {
+    color: #ee6900;
+}
+
+.viewAddress .right {
+    width: 750px;
+    background: #fff;
+    border-radius: 6px;
+    float: left;
+    padding-bottom: 50px;
+}
+
+.orderInputBox {
+    height: 94px;
+}
+
+.combo-select {
+    max-width: 226px;
+    height: 40px;
+    border: 1px solid #ededed;
+    border-radius: 6px;
+    line-height: 40px;
+    display: inline-block;
+    margin: 0;
+    vertical-align: middle;
+    margin-left: 20px;
+    margin-top: 25px;
+}
+
+.combo-select .combo-input {
+    height: 40px;
+    line-height: 40px;
+}
+
+.orderSearchBox {
+    width: 227px;
+    height: 40px;
+    border: 1px solid #ededed;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    text-indent: 0.5em;
+    vertical-align: middle;
+    margin-left: 20px;
+    margin-top: 25px;
+}
+
+.orderSearchBtn {
+    width: 100px;
+    height: 42px;
+    border-radius: 0 6px 6px 0;
+    background: #ed6800;
+    font-size: 18px;
+    color: #fff;
+    border: none;
+    outline: none;
+    vertical-align: middle;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+.orderSearchBtn:hover {
+    background: #f46c00;
+}
+
+table {
+    text-align: center;
+}
+
+.titleName {
+    width: 140px;
+    height: 50px;
+    border-right: 1px solid #e5e5e5;
+}
+
+table .titleBox {
+    background: #f5f5f5;
+}
+
+.titleTel {
+    width: 140px;
+    height: 50px;
+    border-right: 1px solid #e5e5e5;
+}
+
+.titleAddress {
+    width: 250px;
+    height: 50px;
+    border-right: 1px solid #e5e5e5;
+}
+
+.titleOperate {
+    width: 156px;
+    height: 50px;
+}
+
+.tableName {
+    height: 83px;
+}
+
+.tableName, .tableTel, .tableAddress, .tablelOperate {
+    border-bottom: 1px dashed #ededed;
+    color: #555;
+}
+
+.tableAddress {
+    line-height: 24px;
+    text-align: center;
+}
+
+.addresColor {
+    color: #ed6c00;
+}
+
+.isDefaultBtn {
+    width: 98px;
+    height: 27px;
+    line-height: 27px;
+    color: #fff;
+    background: #ee6900;
+    margin-top: 10px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.addAddressBtn {
+    width: 115px;
+    height: 42px;
+    color: #fff;
+    text-align: center;
+    line-height: 42px;
+    background: #ee6900;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 25px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 266px;
+}
+
+.addAddressBtn:hover {
+    background: #f46c00;
+}
+
+input {
+    min-width: 0;
+}
+
+.addPersonInfo {
+    padding-top: 42px;
+}
+
+#addAddress {
+    width: 98%;
+    margin-left: -20px;
+    margin-top: 10px;
+}
+
+#addAddress p label {
+    width: 100px;
+    text-align: right;
+    display: inline-block;
+}
+
+#editAddress {
+    width: 98%;
+    margin: 0 auto;
+}
+
+#editAddress p label {
+    width: 20%;
+    text-align: right;
+    display: inline-block;
+}
+
+.addP {
+    height: 30px;
+    line-height: 40px;
+    margin-bottom: 20px;
+    margin-left: 140px;
+}
+
+.addP input {
+    width: 100px;
+    height: 36px;
+    border: 1px solid #ededed;
+    text-indent: 0.5em;
+    border-radius: 4px;
+}
+
+.addPlong {
+    height: 40px;
+    line-height: 40px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    margin-left: 140px;
+    position: relative;
+}
+
+.addPlong input {
+    line-height: 30px;
+    width: 312px;
+    height: 36px;
+    border: 1px solid #ededed;
+    text-indent: 0.5em;
+    border-radius: 4px;
+}
+
+.addPlong textarea {
+    line-height: 30px;
+    width: 312px;
+    height: 50px;
+    border: 1px solid #ededed;
+    text-indent: 0.5em;
+}
+
+.addTar {
+    margin-bottom: 20px;
+    height: 90px;
+    line-height: 90px;
+}
+
+.addTar textarea {
+    width: 321px;
+    height: 79px;
+    border: 1px solid #ededed;
+    padding-top: 10px;
+    text-indent: 0.5em;
+    resize: none;
+}
+
+.addTar label {
+    vertical-align: top;
+}
+
+.addressChoose {
+    display: none;
+}
+
+.addAddressInfo {
+    position: relative;
+}
+
+.city-picker-span {
+    border: 1px solid #ededed;
+    text-indent: 0.5em;
+}
+
+.addAddress {
+    /*display:none;*/
+}
+
+.icheckbox_flat-red {
+    margin-left: 6px;
+}
+
+.btnBox {
+    text-align: center;
+}
+
+.btnBox input {
+    width: 132px;
+    height: 40px;
+    display: inline-block;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 6px;
+    color: #fff;
+}
+
+.btnBox a {
+    width: 132px;
+    height: 40px;
+    display: inline-block;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 6px;
+    color: #fff;
+    background: #d3d3d3;
+    margin-right: 32px;
+}
+
+.reser {
+    background: #d3d3d3;
+    margin-right: 32px;
+}
+
+.submit {
+    background: #ee6900;
+}
+
+.delAddress {
+    display: none;
+}
+
+.delAddress p {
+    text-align: center;
+}
+
+.delAddress .title {
+    margin-top: 48px;
+    background-color: #FFEC8B;
+}
+
+.delAddress input {
+    width: 132px;
+    height: 40px;
+    display: inline-block;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 6px;
+    color: #fff;
+}
+
+.delBtnBox {
+    margin-top: 50px;
+}
+
+.noData {
+    text-align: center;
+    color: #757575;
+    padding: 50px 0;
+    font-size: 18px;
+    display: none;
+}
+
+.noData p {
+    margin-bottom: 10px;
+}
+
+.qrcode {
+    display: none;
+}
+
+/*.qrcode p label img {
+    width:500px;
+    height:800px;
+}*/
+#monthcode {
+    width: 250px;
+    height: 250px;
+    margin-top: 150px;
+    margin-left: 120px;
+}
+
+#lblcode {
+    margin-top: 150px;
+    margin-left: 200px;
+}
+
+#IMGON {
+    width: 113px;
+    height: 30px;
+    background-color: #f0f4f5;
+    text-align: center;
+    margin-left: 620px;
+    margin-top: 3px;
+    border-radius: 4px;
+    line-height: 30px;
+    color: #fff;
+    background: #ee6900;
+}
+
+#IMGBACK {
+    width: 313px;
+    height: 140px;
+    background-color: #f0f4f5;
+    text-align: center;
+    margin-left: 220px;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+#cardnoimgon {
+    max-width: 100%;
+    max-height: 100%;
+    text-align: center;
+    margin-top: 55px;
+}
+
+#cardnoimgback {
+    max-width: 100%;
+    max-height: 100%;
+    text-align: center;
+    margin-top: 55px;
+}
+
+#sendCode {
+    background: #ee6900;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 110px;
+    border: none;
+    color: #fff;
+    padding-right: 7px;
+}
+
+#orderSubmit {
+    width: 220px;
+    height: 40px;
+    background: #ee6900;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 270px;
+    margin-top: 30px;
+    border: none;
+    color: white;
+}
+
+#caron {
+    margin-top: -86px;
+    display: none;
+    width: 313px;
+    height: 140px;
+    border-radius: 4px;
+}
+
+#carback {
+    margin-top: -86px;
+    display: none;
+    width: 313px;
+    height: 140px;
+    border-radius: 4px;
+}
+
+#Address {
+    width: 315px;
+    height: 40px;
+    resize: none;
+    border-radius: 4px;
+}
+
+#jtzz {
+    vertical-align: 44px;
+}
+
+.addPDetail {
+    height: 30px;
+    line-height: 40px;
+    margin-bottom: 20px;
+    margin-left: 265px;
+}
+
+.addPDetail input {
+    width: 100px;
+    height: 36px;
+    border: 1px solid #ededed;
+    text-indent: 0.5em;
+    border-radius: 4px;
+}
+
+.addaddPDetailPlong {
+    height: 30px;
+    line-height: 40px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    margin-left: 265px;
+}
+
+.addaddPDetailPlong input {
+    line-height: 30px;
+    width: 312px;
+    height: 36px;
+    border: 1px solid #ededed;
+    text-indent: 0.5em;
+    border-radius: 4px;
+}
+
+.addaddPDetailPlong textarea {
+    line-height: 30px;
+    width: 312px;
+    height: 50px;
+    border: 1px solid #ededed;
+    text-indent: 0.5em;
+}
